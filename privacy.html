@@ -25,6 +25,7 @@
   .biz p{color:var(--muted); font-size:14.5px}
   footer{margin-top:44px; padding-top:22px; border-top:1px solid var(--line); color:var(--muted); font-size:13px}
   a{color:var(--coral)}
+  :lang(zh-Hant){font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
   [hidden]{display:none!important}
 </style>
 </head>
@@ -38,6 +39,9 @@
     <button role="tab" data-lang="ko" aria-selected="false">한국어</button>
     <button role="tab" data-lang="en" aria-selected="true">English</button>
     <button role="tab" data-lang="ja" aria-selected="false">日本語</button>
+    <button role="tab" data-lang="es" aria-selected="false">Español</button>
+    <button role="tab" data-lang="pt" aria-selected="false">Português</button>
+    <button role="tab" data-lang="zh" aria-selected="false">繁體中文</button>
   </div>
   <hr class="rule">
 
@@ -123,7 +127,7 @@ Address: 207-2, 16, Yeongudanji 1-gil, Jinhae-gu, Changwon-si, Gyeongsangnam-do,
 • 書き出し・共有：あなたが書き出しや共有を押した場合のみ、あなたが作った画像・PDFが選択先へ渡されます。自動共有はありません。
 • 購入：Proやステッカーパックの決済と購入の確認はストアが行います。当社がカード情報を受け取ることはありません。
 • 写真の認識部品（Google ML Kit）：写真の中の物・人を端末内で認識するGoogleの部品です。写真と認識結果は端末の外に出ませんが、この部品はエラーや性能などの診断情報（端末・アプリの情報、エラーコード、部品のダウンロード記録など。端末の識別子を含む場合があります）をGoogleへ送り、Googleはそれを部品の修正と改善に使います。</p></section>
-    <section><h2>保管と削除</h2><p>すべてのデータは端末内にあります。アプリの削除または端末のアプリデータ削除ですべて消えます。アプリ内でも「設定 → キャッシュ削除」で画像キャッシュと一時ファイルを消せます。</p></section>
+    <section><h2>保管と削除</h2><p>すべてのデータは端末内にあります。アプリの削除または端末のアプリデータ削除ですべて消えます。アプリ内でも「設定 → キャッシュを削除」で画像キャッシュと一時ファイルを消せます。</p></section>
     <section><h2>児童のプライバシー</h2><p>本アプリは14歳未満の児童を対象とせず、児童の個人情報を意図的に収集しません。</p></section>
     <section><h2>変更について</h2><p>ポリシー変更時はアプリ更新とこの画面でお知らせします。重要な変更時は施行日を更新します。</p></section>
     <section class="biz"><h2>個人情報保護責任者・お問い合わせ</h2><p>個人情報保護責任者：Shin Sangkwon
@@ -134,23 +138,116 @@ Address: 207-2, 16, Yeongudanji 1-gil, Jinhae-gu, Changwon-si, Gyeongsangnam-do,
 所在地：207-2, 16, Yeongudanji 1-gil, Jinhae-gu, Changwon-si, Gyeongsangnam-do, Republic of Korea</p></section>
   </div>
 
+  <!-- es -->
+  <div data-body="es" hidden>
+    <section><h2>Nuestro principio</h2><p>Gallory (&quot;la app&quot;) trata tus recuerdos con cuidado. Nuestro principio es sencillo: tus datos se quedan en tu dispositivo. No hace falta crear una cuenta y nunca enviamos tus fotos ni tus creaciones a nuestros servidores.</p></section>
+    <section><h2>Qué información usa la app</h2><p>• Las fotos que eliges y sus metadatos (fecha y hora, ubicación, etc.)
+• Las revistas que creas (portadas, páginas interiores, pines del mapa y textos) y tus favoritos
+• Los ajustes de la app (idioma, estilo del mapa, etc.)
+
+Todo esto se guarda y se procesa únicamente en tu dispositivo.</p></section>
+    <section><h2>Qué no recopilamos</h2><p>• No hay cuentas ni subidas a servidores.
+• Las estadísticas de uso se calculan solo en tu dispositivo y nunca se nos envían (los datos de diagnóstico del componente de reconocimiento de fotos se explican en &quot;Información que se transmite a servicios externos&quot;).
+• No hay anuncios, rastreadores de terceros ni venta de datos.</p></section>
+    <section><h2>Permisos</h2><p>• Acceso a las fotos: para elegir las fotos de tus portadas y páginas.
+• Ubicación (datos EXIF de la foto): para colocar de antemano los pines en una página de mapa. Se procesa por completo en tu dispositivo. No se usa la ubicación del dispositivo.
+Puedes denegar los permisos; solo se limitará la función correspondiente.</p></section>
+    <section><h2>Información que se transmite a servicios externos</h2><p>Algunas funciones necesitan transmitir información limitada a servicios externos. Aun así, nunca se comparte contenido personal como fotos, nombres o notas.
+
+• Mapas: al abrir un mapa, la zona que ves y tu dirección IP se envían al proveedor de mapas (OpenFreeMap, con datos de OpenStreetMap) para descargar las imágenes del mapa.
+• Exportar y compartir: solo cuando pulsas exportar o compartir, la imagen o el PDF que creaste se entrega a la app o a la persona que elijas. Nada se comparte de forma automática.
+• Compras: cuando compras Pro o un paquete de stickers, la tienda gestiona el pago y confirma la compra. Nunca recibimos los datos de tu tarjeta.
+• Reconocimiento de fotos (Google ML Kit): un componente de Google que reconoce objetos y personas de tus fotos dentro de tu dispositivo. Las fotos y los resultados no salen de tu dispositivo, pero el componente envía a Google información de diagnóstico (datos del dispositivo y de la app, códigos de error, registros de descarga y similares, que pueden incluir un identificador del dispositivo), que Google usa para corregir y mejorar el componente.</p></section>
+    <section><h2>Conservación y eliminación</h2><p>Todos los datos están en tu dispositivo. Si eliminas la app o sus datos, se borra todo. Dentro de la app también puedes borrar la caché de imágenes y los archivos temporales en &quot;Ajustes → Vaciar caché&quot;.</p></section>
+    <section><h2>Privacidad de los menores</h2><p>La app no está dirigida a menores de 14 años y no recopila su información personal de forma intencionada.</p></section>
+    <section><h2>Cambios</h2><p>Si esta política cambia, te avisaremos mediante una actualización de la app y en esta pantalla. Si el cambio es importante, actualizaremos la fecha de entrada en vigor.</p></section>
+    <section class="biz"><h2>Responsable de protección de datos · Contacto</h2><p>Responsable de protección de datos: Shin Sangkwon
+Contacto: <a href="mailto:support@gallory.app">support@gallory.app</a></p></section>
+    <section class="biz"><h2>Información de la empresa</h2><p>Empresa: raypick Inc.
+Representante: Shin Sangkwon
+N.º de registro de empresa: 781-86-04185
+Dirección: 207-2, 16, Yeongudanji 1-gil, Jinhae-gu, Changwon-si, Gyeongsangnam-do, Republic of Korea</p></section>
+  </div>
+
+  <!-- pt -->
+  <div data-body="pt" hidden>
+    <section><h2>Nosso princípio</h2><p>O Gallory (&quot;o app&quot;) cuida bem das suas memórias. Nosso princípio é simples: seus dados ficam no seu aparelho. Não é preciso criar conta, e nunca enviamos suas fotos nem suas criações para nossos servidores.</p></section>
+    <section><h2>Quais informações o app usa</h2><p>• As fotos que você escolhe e seus metadados (data e hora, localização etc.)
+• As revistas que você cria (capas, páginas internas, pins do mapa e textos) e seus favoritos
+• Os ajustes do app (idioma, estilo do mapa etc.)
+
+Tudo isso é armazenado e processado somente no seu aparelho.</p></section>
+    <section><h2>O que não coletamos</h2><p>• Não há contas nem envio para servidores.
+• As estatísticas de uso são calculadas somente no seu aparelho e nunca são enviadas para nós (os dados de diagnóstico do componente de reconhecimento de fotos estão explicados em &quot;Informações transmitidas a serviços externos&quot;).
+• Não há anúncios, rastreadores de terceiros nem venda de dados.</p></section>
+    <section><h2>Permissões</h2><p>• Acesso às fotos: para escolher as fotos das suas capas e páginas.
+• Localização (dados EXIF da foto): para posicionar previamente os pins em uma página de mapa. Tudo é processado no seu aparelho. A localização do aparelho não é usada.
+Você pode negar as permissões; apenas o recurso correspondente fica limitado.</p></section>
+    <section><h2>Informações transmitidas a serviços externos</h2><p>Alguns recursos precisam transmitir informações limitadas a serviços externos. Mesmo assim, conteúdos pessoais como fotos, nomes ou anotações nunca são compartilhados.
+
+• Mapas: ao abrir um mapa, a área que você vê e seu endereço IP são enviados ao provedor de mapas (OpenFreeMap, com dados do OpenStreetMap) para baixar as imagens do mapa.
+• Exportar e compartilhar: somente quando você toca em exportar ou compartilhar, a imagem ou o PDF que você criou é entregue ao app ou à pessoa que você escolher. Nada é compartilhado automaticamente.
+• Compras: quando você compra o Pro ou um pacote de adesivos, a loja processa o pagamento e confirma a compra. Nunca recebemos os dados do seu cartão.
+• Reconhecimento de fotos (Google ML Kit): um componente do Google que reconhece objetos e pessoas nas suas fotos dentro do seu aparelho. As fotos e os resultados não saem do aparelho, mas o componente envia ao Google informações de diagnóstico (dados do aparelho e do app, códigos de erro, registros de download e similares, que podem incluir um identificador do aparelho), usadas pelo Google para corrigir e melhorar o componente.</p></section>
+    <section><h2>Armazenamento e exclusão</h2><p>Todos os dados ficam no seu aparelho. Ao excluir o app ou os dados dele, tudo é apagado. No próprio app, você também pode apagar o cache de imagens e os arquivos temporários em &quot;Ajustes → Limpar cache&quot;.</p></section>
+    <section><h2>Privacidade de crianças</h2><p>O app não é direcionado a menores de 14 anos e não coleta intencionalmente informações pessoais deles.</p></section>
+    <section><h2>Alterações</h2><p>Se esta política mudar, avisaremos por meio de uma atualização do app e nesta tela. Em caso de mudança importante, atualizaremos a data de vigência.</p></section>
+    <section class="biz"><h2>Encarregado de proteção de dados · Contato</h2><p>Encarregado de proteção de dados: Shin Sangkwon
+Contato: <a href="mailto:support@gallory.app">support@gallory.app</a></p></section>
+    <section class="biz"><h2>Informações da empresa</h2><p>Empresa: raypick Inc.
+Representante: Shin Sangkwon
+Registro da empresa: 781-86-04185
+Endereço: 207-2, 16, Yeongudanji 1-gil, Jinhae-gu, Changwon-si, Gyeongsangnam-do, Republic of Korea</p></section>
+  </div>
+
+  <!-- zh -->
+  <div data-body="zh" lang="zh-Hant" hidden>
+    <section><h2>我們的原則</h2><p>Gallory（以下稱「本 App」）會好好對待你的回憶。我們的原則很簡單：你的資料只留在你的裝置裡。不需要註冊帳號，我們也不會把你的照片和作品傳到我們的伺服器。</p></section>
+    <section><h2>本 App 會使用的資訊</h2><p>• 你選擇的照片及其中繼資料（拍攝時間、位置等）
+• 你製作的雜誌（封面、內頁、地圖圖釘、文字）和最愛
+• App 設定（語言、地圖樣式等）
+
+以上資訊只會在你的裝置裡儲存和處理。</p></section>
+    <section><h2>我們不會蒐集的資訊</h2><p>• 沒有帳號，也不會上傳到伺服器。
+• 使用統計只在你的裝置裡計算，不會傳送給我們（照片辨識元件的診斷資訊，請見下方「傳送給外部服務的資訊」）。
+• 沒有廣告，沒有第三方追蹤器，也不會販售資料。</p></section>
+    <section><h2>權限用途</h2><p>• 照片：用來選擇要放進封面和內頁的照片。
+• 位置（照片的 EXIF 資訊）：用來預先在地圖頁放上圖釘，全程在你的裝置裡處理。不會使用裝置的目前位置。
+你可以拒絕授權，只有相關功能會受到限制。</p></section>
+    <section><h2>傳送給外部服務的資訊</h2><p>部分功能需要把有限的資訊傳送給外部服務才能運作。即使如此，照片、姓名、備註等個人內容也不會傳送出去。
+
+• 地圖圖磚：開啟地圖時，你正在瀏覽的地圖範圍和 IP 位址會傳送給地圖供應商（OpenFreeMap，使用 OpenStreetMap 資料），以取得地圖圖片。
+• 匯出與分享：只有在你點選匯出或分享時，你製作的圖片或 PDF 才會交給你選擇的 App 或對象。不會自動分享任何內容。
+• 購買：購買 Pro 或貼紙包時，付款和購買確認由商店處理。我們不會收到你的信用卡資料。
+• 照片辨識元件（Google ML Kit）：Google 提供的元件，在你的裝置裡辨識照片中的物品和人物。照片和辨識結果不會離開你的裝置，但這個元件會把診斷資訊（裝置與 App 資訊、錯誤代碼、元件下載紀錄等，可能包含裝置識別碼）傳送給 Google，供 Google 修正和改善這個元件。</p></section>
+    <section><h2>保存與刪除</h2><p>所有資料都在你的裝置裡。刪除 App 或清除 App 的資料後，就會全部刪除。你也可以在 App 裡點「設定 → 清除快取」，清除圖片快取和暫存檔案。</p></section>
+    <section><h2>兒童隱私</h2><p>本 App 並非以未滿 14 歲的兒童為對象，也不會刻意蒐集兒童的個人資料。</p></section>
+    <section><h2>政策變更</h2><p>政策如有變更，我們會透過 App 更新和這個頁面通知你。如有重大變更，也會更新生效日期。</p></section>
+    <section class="biz"><h2>個人資料保護負責人 · 聯絡方式</h2><p>個人資料保護負責人：Shin Sangkwon
+聯絡信箱：<a href="mailto:support@gallory.app">support@gallory.app</a></p></section>
+    <section class="biz"><h2>公司資訊</h2><p>公司名稱：raypick Inc.
+代表人：Shin Sangkwon
+營業登記號碼：781-86-04185
+地址：207-2, 16, Yeongudanji 1-gil, Jinhae-gu, Changwon-si, Gyeongsangnam-do, Republic of Korea</p></section>
+  </div>
+
   <footer>© 2026 raypick Inc. · <a href="mailto:support@gallory.app">support@gallory.app</a></footer>
 </div>
 
 <script>
-  var titles={"ko": "개인정보처리방침", "en": "Privacy Policy", "ja": "プライバシーポリシー"};
-  var effs={"ko": "시행일 2026.10.26", "en": "Effective 2026.10.26", "ja": "施行日 2026.10.26"};
+  var titles={"ko": "개인정보처리방침", "en": "Privacy Policy", "ja": "プライバシーポリシー", "es": "Política de privacidad", "pt": "Política de privacidade", "zh": "隱私權政策"};
+  var effs={"ko": "시행일 2026.10.26", "en": "Effective 2026.10.26", "ja": "施行日 2026.10.26", "es": "Fecha de entrada en vigor: 2026.10.26", "pt": "Data de vigência: 2026.10.26", "zh": "生效日期 2026.10.26"};
   var btns=document.querySelectorAll('.lang button');
   function pick(lang){
     btns.forEach(function(x){x.setAttribute('aria-selected', x.dataset.lang===lang?'true':'false')});
     document.querySelectorAll('[data-body]').forEach(function(d){d.hidden = d.dataset.body!==lang});
     document.getElementById('ttl').textContent=titles[lang];
     document.getElementById('eff').textContent=effs[lang];
-    document.documentElement.lang=lang;
+    document.documentElement.lang = lang==='zh' ? 'zh-Hant' : lang;
   }
   btns.forEach(function(b){ b.addEventListener('click',function(){ pick(b.dataset.lang); }); });
-  // 기본은 영어(2026-10-26 대표님) — 브라우저 언어로 바꾸지 않는다. ?lang=ko|ja 만.
-  var q=(new URLSearchParams(location.search).get('lang')||'').slice(0,2); if(q==='ko'||q==='ja') pick(q);
+  // 기본은 영어(2026-10-26 대표님) — 브라우저 언어로 바꾸지 않는다. ?lang=ko|ja|es|pt|zh 만.
+  var q=(new URLSearchParams(location.search).get('lang')||'').slice(0,2); if(titles[q]) pick(q);
 </script>
 </body>
 </html>
